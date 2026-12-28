@@ -1,0 +1,32 @@
+{
+  "name": "automora-atelier-web",
+  "version": "1.0.0",
+  "description": "Automora Atelier garment ERP client",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tanstack/react-query": "^5.108.7",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.91.0",
+    "motion": "^15.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

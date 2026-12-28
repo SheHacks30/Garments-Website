@@ -1,0 +1,138 @@
+{
+  "targetMs": 2000,
+  "startedAt": "2026-12-14T16:36:14.236Z",
+  "finishedAt": "2026-12-14T16:36:17.212Z",
+  "api": "http://localhost:5002/api",
+  "requests": 60,
+  "concurrency": 10,
+  "passed": true,
+  "endpoints": [
+    {
+      "path": "/dashboard",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 759,
+      "requestsPerSecond": 79,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 85,
+        "p50": 118,
+        "p95": 167,
+        "p99": 176,
+        "max": 176
+      }
+    },
+    {
+      "path": "/products?limit=100",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 159,
+      "requestsPerSecond": 377.2,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 20,
+        "p50": 27,
+        "p95": 31,
+        "p99": 33,
+        "max": 33
+      }
+    },
+    {
+      "path": "/invoices?limit=50",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 316,
+      "requestsPerSecond": 189.7,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 43,
+        "p50": 52,
+        "p95": 57,
+        "p99": 59,
+        "max": 59
+      }
+    },
+    {
+      "path": "/customers/measurements",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 220,
+      "requestsPerSecond": 272.8,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 28,
+        "p50": 36,
+        "p95": 44,
+        "p99": 45,
+        "max": 45
+      }
+    },
+    {
+      "path": "/production/board",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 198,
+      "requestsPerSecond": 303.7,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 27,
+        "p50": 33,
+        "p95": 35,
+        "p99": 36,
+        "max": 36
+      }
+    },
+    {
+      "path": "/reports",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 488,
+      "requestsPerSecond": 122.8,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 42,
+        "p50": 71,
+        "p95": 130,
+        "p99": 149,
+        "max": 149
+      }
+    },
+    {
+      "path": "/finance",
+      "requests": 60,
+      "concurrency": 10,
+      "durationMs": 292,
+      "requestsPerSecond": 205.5,
+      "statuses": {
+        "200": 60
+      },
+      "failures": 0,
+      "latencyMs": {
+        "min": 36,
+        "p50": 47,
+        "p95": 58,
+        "p99": 63,
+        "max": 63
+      }
+    }
+  ],
+  "note": "Local single-instance benchmark. Production sizing should repeat this against agreed realistic volumes and hosting."
+}

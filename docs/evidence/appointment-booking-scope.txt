@@ -1,0 +1,23 @@
+Appointment booking scope — UI verification
+Date: 15 December 2026
+Environment: API http://localhost:5000 (development, standalone MongoDB fallback);
+             Vite preview http://localhost:4173; Chrome via Playwright at 1440x900;
+             service workers blocked.
+
+Role     Client options in "New appointment"     Expected
+Tailor   5                                       5 assigned-bench clients
+Sales    16                                      16 (full active client book)
+
+Tailor options: Farhan Merchant, Arjun Nair, Zoya Qureshi, Rehan Sheikh, Ayaan Mehta.
+These are the 5 distinct clients on the tailor's 5 assigned job cards.
+
+Checks
+- Tailor modal offers no unassigned client; the API still returns 403 for an
+  unassigned client appointment (covered by the RBAC audit).
+- Sales retains the full 16-client book.
+- No horizontal document overflow at 1440x900 in either session.
+- No page errors in either session.
+
+Screenshots
+- docs/screenshots/app/tailor-appointment-modal-1440x900.png
+- docs/screenshots/app/sales-appointment-modal-1440x900.png

@@ -1,0 +1,85 @@
+import mongoose from 'mongoose';
+
+const tailoringOrderSchema = new mongoose.Schema(
+  {
+    orderNumber: { type: String, required: true, unique: true, index: true },
+    customer: { type: mongoose.Schema.Types.ObjectId, ref: 'Customer', required: true, index: true },
+    customerSnapshot: { type: mongoose.Schema.Types.Mixed, required: true },
+    garmentType: { type: String, enum: ['Shirt', 'Blazer', 'Trouser'], required: true, index: true },
+    style: {
+      name: { type: String, required: true },
+      description: { type: String, default: '' },
+      collar: { type: String, default: '' },
+      lapel: { type: String, default: '' },
+      monogram: { type: String, default: '' },
+      notes: { type: String, default: '' },
+    },
+    quantity: { type: Number, default: 1, min: 1 },
+    measurementProfile: { type: mongoose.Schema.Types.ObjectId, ref: 'MeasurementProfile', required: true },
+    measurementVersion: { type: Number, required: true },
+    measurementSnapshot: {
+      garmentType: String,
+      version: Number,
+      unit: String,
+      values: mongoose.Schema.Types.Mixed,
+      fitPreference: String,
+      notes: String,
+      recordedAt: Date,
+      recordedByName: String,
+    },
+    fabric: {
+      fabric: { type: mongoose.Schema.Types.ObjectId, ref: 'Fabric', default: null },
+      roll: { type: mongoose.Schema.Types.ObjectId, ref: 'FabricRoll', default: null },
+      name: { type: String, default: '' },
+      color: { type: String, default: '' },
+      rollNumber: { type: String, default: '' },
+      reservedMeters: { type: Number, default: 0 },
+      issuedMeters: { type: Number, default: 0 },
+      consumedMeters: { type: Number, default: 0 },
+      wastageMeters: { type: Number, default: 0 },
+      returnedMeters: { type: Number, default: 0 },
+    },
+    price: { type: Number, required: true, min: 0 },
+    discountPercent: { type: Number, default: 0, min: 0, max: 100 },
+    discountAmount: { type: Number, default: 0 },
+    total: { type: Number, required: true, min: 0 },
+    advance: { type: Number, default: 0 },
+    paid: { type: Number, default: 0 },
+    balance: { type: Number, default: 0 },
+    bookingDate: { type: Date, default: Date.now },
+    deliveryDate: { type: Date, required: true, index: true },
+    instructions: { type: String, default: '' },
+    priority: { type: String, enum: ['standard', 'priority', 'urgent'], default: 'standard' },
+    status: {
+      type: String,
+      enum: [
+        'booked',
+        'fabric_issued',
+        'cutting',
+        'stitching',
+        'trial',
+        'alteration',
+        'quality_check',
+        'ready',
+        'delivered',
+        'cancelled',
+      ],
+      default: 'booked',
+      index: true,
+    },
+    jobCard: { type: mongoose.Schema.Types.ObjectId, ref: 'JobCard', default: null },
+    tailorName: { type: String, default: 'Atelier queue' },
+    deliveredAt: { type: Date, default: null },
+    cancelledAt: { type: Date, default: null },
+    cancellationReason: { type: String, default: '' },
+    createdBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
+    createdByName: { type: String, required: true },
+  },
+  { timestamps: true },
+);
+
+tailoringOrderSchema.index({ deliveryDate: 1, status: 1 });
+tailoringOrderSchema.index({ customer: 1, createdAt: -1 });
+tailoringOrderSchema.index({ 'measurementProfile': 1, measurementVersion: 1 });
+
+export default mongoose.model('TailoringOrder', tailoringOrderSchema);

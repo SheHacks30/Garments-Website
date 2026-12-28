@@ -1,0 +1,37 @@
+{
+  "name": "automora-atelier-api",
+  "version": "1.0.0",
+  "description": "Automora Atelier garment ERP API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed/seed.js",
+    "portal:backfill": "node scripts/backfill-portal.mjs",
+    "test:unit": "node --test test/finance.unit.test.mjs test/exchange.unit.test.mjs",
+    "backup": "node scripts/backup.mjs",
+    "restore:test": "node scripts/restore-test.mjs",
+    "monitor:availability": "node scripts/availability.mjs",
+    "test:performance": "node scripts/performance.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bson": "^7.3.4",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "morgan": "^1.12.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

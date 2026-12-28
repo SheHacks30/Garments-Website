@@ -1,0 +1,17 @@
+{
+  "name": "automora-atelier-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automora Atelier — premium garment retail and bespoke tailoring ERP",
+  "scripts": {
+    "dev": "concurrently -n API,ATELIER -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "server": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "preview": "npm --prefix client run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

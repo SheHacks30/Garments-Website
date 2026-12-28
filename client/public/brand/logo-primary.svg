@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="title">
+  <title id="title">Automora Atelier — Bombay</title>
+  <g transform="translate(8 16) scale(1)">
+    <circle cx="32" cy="32" r="29.2" fill="none" stroke="#302820" stroke-width="0.9" opacity="0.5"/>
+    <path d="M18.4 46.6 32 16.1l13.6 30.5" fill="none" stroke="#302820" stroke-width="1.85" stroke-linejoin="miter" stroke-linecap="square"/>
+    <path d="M24.1 35.5h14" fill="none" stroke="#B89A68" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M38.3 36.6c3.6-3 5.7-6.4 6.4-10.4" fill="none" stroke="#B89A68" stroke-width="0.95" stroke-linecap="round"/>
+    <circle cx="44.9" cy="25.6" r="1.25" fill="#B89A68"/>
+  </g>
+  <text x="86" y="45" font-family="Cormorant Garamond, Georgia, serif" font-size="27" font-weight="500" letter-spacing="7" fill="#302820">AUTOMORA</text>
+  <text x="88" y="66" font-family="Manrope, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="4.8" fill="#81796F">ATELIER · BOMBAY</text>
+</svg>

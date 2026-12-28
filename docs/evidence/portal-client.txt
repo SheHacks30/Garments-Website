@@ -1,0 +1,68 @@
+Client portal, automatic client login and client ↔ tailor messaging — verification
+Date: 18 December 2026
+Environment: API http://localhost:5000 (development, standalone MongoDB local fallback),
+             Express serving client/dist; Chrome via Playwright; service workers blocked.
+
+1. Seeded client login and portal
+   - Login ayaan.mehta@example.com / Automora@2026 → role=client, permissions=["portal.view"], lands /portal.
+   - Overview: 1 commission in motion (ATL/ORD/2026-27/0002 · The Midnight Bar Jacket · stitching),
+     tailor Imran Qureshi, 3 ready-to-wear invoices, 5 receipts, 1 upcoming fitting.
+     Account value ₹1,56,550 · paid ₹1,17,025 · outstanding ₹39,525.
+   - Orders: full bespoke detail — 7 measurement values (Blazer v1), style/instructions once,
+     cloth, job-card stages, price/discount/total/advance/paid/balance, order receipt,
+     3 expandable invoices with line items and totals, 5 payment receipts.
+   - Messages: 4-bubble conversation after live test; client sent a message from the UI (201),
+     tailor replied (201), client saw the reply and the unread badge cleared. A later client
+     follow-up (201) shows as unread badge 1 on the tailor nav; left unread in the demo data.
+   - Client /customers → redirected back to /portal (API 403 "This area is for house staff").
+   - Sign out → /login.
+
+2. Tailor Messages desk
+   - Nav includes Messages for tailor only; `/messages` lists 5 assigned orders
+     (Ayaan Mehta, Zoya Qureshi, Farhan Merchant, Arjun Nair, Rehan Sheikh) with unread state.
+   - Replied to Ayaan from the UI; thread rendered 4 bubbles; `/production/:id` shows "Message client".
+   - After the client follow-up, signing in as tailor shows a "Messages 1" unread badge on the nav.
+   - Tailor /portal → redirected to /production (API 403 "This area is for clients").
+   - Owner and Sales tokens to /messages/threads → 403.
+
+3. Automatic client portal access on client creation
+   - Sales created a test client through the client-book modal; response created ClientAccount
+     automatically and showed the one-time credential panel:
+       login: portal.test@example.com
+       temporary password: Client@1234  (demo rule: Client@ + last 4 mobile digits)
+       demo delivery: simulated email invite logged.
+   - New client logged in on /login → landed /portal; empty order book and empty conversations; no errors.
+   - Test client, account, notification and audit rows removed afterwards; customer counter restored
+     to 19 (17 clients / 17 portal accounts remain).
+
+4. Seed / backfill
+   - Fresh temporary DB (`automora_atelier_seedtest`): seed created 14 clients, 14 client accounts,
+     5 portal messages; test DB dropped afterwards.
+   - `npm --prefix server run portal:backfill` on the live demo DB: 17 client accounts created,
+     5 demo messages; rerun idempotent (0 created, 0 messages).
+
+5. Layout and errors
+   - No horizontal overflow at 1440×900 or 390×844 on client overview, orders and messages,
+     or tailor messages.
+   - No page errors on client or tailor flows.
+
+6. Suites run
+   - node server/scripts/audit-rbac.mjs → 259/259 pass (includes 8 client-portal isolation checks:
+     seeded login, own order book, message scoping, staff endpoint denial, foreign order message 404,
+     client refresh rotation/replay 401, staff token 403, tailor desk 403 for owner/sales,
+     bench-assigned threads).
+   - node server/scripts/smoke.mjs → 29/29 pass.
+   - npm --prefix server run test:unit → 18/18 pass.
+
+Screenshots
+   docs/screenshots/portal/client-overview-1440x900.png
+   docs/screenshots/portal/client-overview-390x844.png
+   docs/screenshots/portal/client-orders-1440x900.png
+   docs/screenshots/portal/client-orders-390x844.png
+   docs/screenshots/portal/client-messages-1440x900.png
+   docs/screenshots/portal/client-messages-390x844.png
+   docs/screenshots/portal/client-portal-invite-1440x900.png
+   docs/screenshots/portal/client-empty-overview-1440x900.png
+   docs/screenshots/portal/tailor-messages-1440x900.png
+   docs/screenshots/portal/tailor-messages-390x844.png
+   docs/screenshots/portal/sales-client-detail-portal-1440x900.png

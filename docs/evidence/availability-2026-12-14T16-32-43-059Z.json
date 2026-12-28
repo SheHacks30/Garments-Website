@@ -1,0 +1,1225 @@
+{
+  "targetPercent": 99.5,
+  "api": "http://localhost:5002/api",
+  "startedAt": "2026-12-14T16:32:43.059Z",
+  "finishedAt": "2026-12-14T16:36:04.546Z",
+  "samples": 200,
+  "intervalMs": 1000,
+  "durationSeconds": 201.5,
+  "successes": 200,
+  "failures": 0,
+  "successRatePercent": 100,
+  "downtimeSecondsEstimate": 0,
+  "latencyMs": {
+    "min": 1,
+    "p50": 2,
+    "p95": 5,
+    "p99": 8,
+    "max": 136
+  },
+  "lastError": null,
+  "passed": true,
+  "note": "Local/staging sample only. Monthly 99.5% availability requires a continuous external monitor and hosting evidence.",
+  "records": [
+    {
+      "at": "2026-12-14T16:32:43.211Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 136
+    },
+    {
+      "at": "2026-12-14T16:32:44.216Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:32:45.231Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:46.249Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 6
+    },
+    {
+      "at": "2026-12-14T16:32:47.256Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:48.276Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 5
+    },
+    {
+      "at": "2026-12-14T16:32:49.289Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 6
+    },
+    {
+      "at": "2026-12-14T16:32:50.302Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:51.307Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:52.329Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 8
+    },
+    {
+      "at": "2026-12-14T16:32:53.338Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:32:54.356Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:32:55.370Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:56.384Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:32:57.395Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:58.413Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:32:59.426Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:00.436Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:01.443Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:02.445Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:03.448Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:04.452Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:05.460Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:06.474Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:07.479Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:08.499Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:09.509Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:10.511Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:11.527Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 5
+    },
+    {
+      "at": "2026-12-14T16:33:12.540Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:13.555Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:14.569Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:15.585Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:16.596Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:17.598Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:18.611Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:19.629Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:20.646Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:21.661Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:22.675Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:23.691Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:24.695Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:25.711Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:26.716Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:27.725Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:28.743Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:29.756Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:30.758Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:31.774Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:32.796Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 8
+    },
+    {
+      "at": "2026-12-14T16:33:33.807Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 5
+    },
+    {
+      "at": "2026-12-14T16:33:34.816Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:35.829Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:36.834Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:37.849Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:38.867Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:39.884Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:40.901Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:41.906Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:42.912Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:43.922Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:44.937Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:45.950Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:46.961Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:47.966Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:48.983Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:49.989Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:51.006Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:52.018Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:53.028Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:33:54.041Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:33:55.046Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:33:56.061Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:57.075Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 5
+    },
+    {
+      "at": "2026-12-14T16:33:58.092Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:33:59.107Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:00.126Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:34:01.134Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:02.149Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:03.165Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:04.182Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:05.193Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:06.211Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:07.216Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:08.231Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:09.235Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:10.238Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:11.245Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:12.257Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:13.273Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:14.285Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:15.302Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:34:16.319Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:17.338Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:18.339Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:19.343Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:20.346Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:21.363Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:22.370Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:23.374Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:24.390Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:25.406Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:34:26.417Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:27.427Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:28.443Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:29.460Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:30.473Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:31.491Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:32.494Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:33.497Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:34.511Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:35.523Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:36.538Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:37.551Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:38.569Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:39.574Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:40.589Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:41.591Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:42.597Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:43.614Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:34:44.634Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:45.643Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 6
+    },
+    {
+      "at": "2026-12-14T16:34:46.657Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:47.674Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:48.685Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:49.699Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:50.703Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:51.722Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 6
+    },
+    {
+      "at": "2026-12-14T16:34:52.730Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:34:53.742Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:54.757Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:34:55.772Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:56.774Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:57.785Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:34:58.799Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:34:59.812Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:00.823Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:01.836Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:02.854Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:03.862Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:04.879Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:05.894Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:06.899Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:35:07.910Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:08.927Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:09.943Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:10.958Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:11.974Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:12.989Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:14.006Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:15.010Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:16.016Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:17.022Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:18.037Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:19.057Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:35:20.069Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:21.081Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:22.103Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 5
+    },
+    {
+      "at": "2026-12-14T16:35:23.118Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:24.134Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:25.147Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:26.163Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:27.178Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:28.194Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:29.212Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:35:30.223Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:31.239Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:32.254Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:33.267Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:34.272Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:35.274Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:36.279Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:37.281Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:38.294Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:39.307Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:40.319Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:41.336Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:42.351Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:43.354Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:44.356Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:45.378Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:46.381Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:47.385Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:48.389Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:49.392Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:50.396Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:51.403Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:52.418Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:53.421Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:54.437Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:35:55.441Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:56.458Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 4
+    },
+    {
+      "at": "2026-12-14T16:35:57.470Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:35:58.475Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 3
+    },
+    {
+      "at": "2026-12-14T16:35:59.487Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:36:00.493Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:36:01.498Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 1
+    },
+    {
+      "at": "2026-12-14T16:36:02.514Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:36:03.530Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    },
+    {
+      "at": "2026-12-14T16:36:04.544Z",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 2
+    }
+  ]
+}
